@@ -1,0 +1,13 @@
+{
+  "name": "ts-study",
+  "scripts": {
+    "start": "tsc && node dist/index.js",
+    "format": "prettier . --write"
+  },
+  "private": true,
+  "dependencies": {
+    "@types/node": "^22.13.4",
+    "prettier": "^3.5.3",
+    "typescript": "^5.7.3"
+  }
+}
